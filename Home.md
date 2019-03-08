@@ -4,6 +4,6 @@ Welcome to the disarm-faas-docker wiki!
 1. `swarm init`
 1. Clone this repo
 1. `docker stack up -c traefik.docker-compose.yml rp`
-1. Create secrets
+1. Create secrets (`basic-auth-user` and `basic-auth-password`)
 1. Deploy from 'stack templates'
 1. Replace the Stack config from this repo
