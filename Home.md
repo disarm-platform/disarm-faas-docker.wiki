@@ -2,7 +2,7 @@ Welcome to the disarm-faas-docker wiki!
 
 ## Deploy from scratch:
 1. Create a server
-1. `swarm init`
+1. `docker swarm init`
 1. Clone this repo
 1. `docker stack up -c traefik.docker-compose.yml rp`
 1. Create secrets (`basic-auth-user` and `basic-auth-password`)
