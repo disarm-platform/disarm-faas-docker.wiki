@@ -11,4 +11,4 @@ Welcome to the disarm-faas-docker wiki!
 
 
 ## GCS VM
-1. Firewall rule with ports: `tcp:2377; tcp:7946; udp:7946; udp:4789`
+1. Firewall rule with ports: `tcp:2377; tcp:7946; udp:7946; udp:4789` [more info](https://gist.github.com/BretFisher/7233b7ecf14bc49eb47715bbeb2a2769)
