@@ -9,6 +9,7 @@ Welcome to the disarm-faas-docker wiki!
 1. Create secrets (`basic-auth-user` and `basic-auth-password`)
 1. Deploy from 'stack templates'
 1. Replace the Stack config from this repo
+1. Change config and redeploy `rp`, to remove Traefik public dashboard (see `traefik.docker-compose.yml`)
 
 
 ## GCS VM
