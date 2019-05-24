@@ -8,3 +8,7 @@ Welcome to the disarm-faas-docker wiki!
 1. Create secrets (`basic-auth-user` and `basic-auth-password`)
 1. Deploy from 'stack templates'
 1. Replace the Stack config from this repo
+
+
+## GCS VM
+1. Firewall rule with ports: `tcp:2377; tcp:7946; udp:7946; udp:4789`
